@@ -8,12 +8,12 @@
     "checkedAt": "2026-11-06T08:34:11.158Z"
   },
   "koshervillage.com": {
-    "lastAttempt": "2026-11-28T08:23:54.375Z",
+    "lastAttempt": "2026-11-29T08:24:47.876Z",
     "ok": true,
     "error": null,
     "adapter": "koshervillage",
     "items": 10000,
-    "checkedAt": "2026-11-28T08:25:55.735Z"
+    "checkedAt": "2026-11-29T08:26:49.191Z"
   },
   "gourmetglatt.com": {
     "lastAttempt": "2026-11-05T21:11:17.379Z",
@@ -65,51 +65,51 @@
     "error": "No public product catalog found (no Shopify feed, no product sitemap). Needs a custom adapter or the store sells through an app only."
   },
   "seasonskosher.com/lakewood": {
-    "lastAttempt": "2026-11-28T08:23:54.375Z",
+    "lastAttempt": "2026-11-29T08:24:47.876Z",
     "ok": true,
     "adapter": "mycloudgrocer",
-    "items": 10749,
-    "checkedAt": "2026-11-28T08:32:39.000Z",
+    "items": 10738,
+    "checkedAt": "2026-11-29T08:34:12.136Z",
     "error": null
   },
   "aisle9market.com/lakewood": {
-    "lastAttempt": "2026-11-28T08:23:54.375Z",
+    "lastAttempt": "2026-11-29T08:24:47.876Z",
     "ok": true,
     "adapter": "mycloudgrocer",
-    "items": 6815,
-    "checkedAt": "2026-11-28T08:30:13.251Z",
+    "items": 6779,
+    "checkedAt": "2026-11-29T08:30:41.665Z",
     "error": null
   },
   "nutmegkoshermarket.com/lakewood-nj": {
-    "lastAttempt": "2026-11-28T08:23:54.375Z",
+    "lastAttempt": "2026-11-29T08:24:47.876Z",
     "ok": true,
     "adapter": "mycloudgrocer",
-    "items": 9654,
-    "checkedAt": "2026-11-28T08:32:54.696Z",
+    "items": 9643,
+    "checkedAt": "2026-11-29T08:33:16.008Z",
     "error": null
   },
   "kosherwest.com/lakewood-nj": {
-    "lastAttempt": "2026-11-28T08:23:54.375Z",
+    "lastAttempt": "2026-11-29T08:24:47.876Z",
     "ok": true,
     "adapter": "mycloudgrocer",
-    "items": 10520,
-    "checkedAt": "2026-11-28T08:31:16.526Z",
+    "items": 10532,
+    "checkedAt": "2026-11-29T08:31:59.338Z",
     "error": null
   },
   "superstopnj.com/lakewood": {
-    "lastAttempt": "2026-11-28T08:25:55.735Z",
+    "lastAttempt": "2026-11-29T08:26:49.191Z",
     "ok": true,
     "adapter": "mycloudgrocer",
-    "items": 6462,
-    "checkedAt": "2026-11-28T08:32:13.344Z",
+    "items": 6465,
+    "checkedAt": "2026-11-29T08:32:28.407Z",
     "error": null
   },
   "seasonskosher.com/toms-river": {
-    "lastAttempt": "2026-11-28T08:30:13.251Z",
+    "lastAttempt": "2026-11-29T08:30:41.665Z",
     "ok": true,
     "adapter": "mycloudgrocer",
-    "items": 8337,
-    "checkedAt": "2026-11-28T08:38:26.312Z",
+    "items": 8334,
+    "checkedAt": "2026-11-29T08:38:58.932Z",
     "error": null
   }
 }
