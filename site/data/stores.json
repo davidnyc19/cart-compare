@@ -355,50 +355,50 @@
    "origin": "https://aisle9market.com",
    "checkout": "mcg-cart",
    "storeId": 1,
-   "checkedAt": "2026-12-06T08:31:10.968Z",
-   "items": 6768
+   "checkedAt": "2026-12-07T21:01:12.401Z",
+   "items": 6801
   },
   "koshervillage.com": {
    "origin": "https://www.koshervillage.com",
    "checkout": "product-links",
    "storeId": null,
-   "checkedAt": "2026-12-06T08:26:37.161Z",
+   "checkedAt": "2026-12-07T20:56:52.928Z",
    "items": 10000
   },
   "kosherwest.com/lakewood-nj": {
    "origin": "https://www.kosherwest.com",
    "checkout": "mcg-cart",
    "storeId": 1,
-   "checkedAt": "2026-12-06T08:32:02.968Z",
-   "items": 10667
+   "checkedAt": "2026-12-07T21:02:13.847Z",
+   "items": 10630
   },
   "nutmegkoshermarket.com/lakewood-nj": {
    "origin": "https://www.nutmegkoshermarket.com",
    "checkout": "mcg-cart",
    "storeId": 1,
-   "checkedAt": "2026-12-06T08:33:53.899Z",
-   "items": 9750
+   "checkedAt": "2026-12-07T21:04:05.842Z",
+   "items": 9786
   },
   "seasonskosher.com/lakewood": {
    "origin": "https://seasonskosher.com",
    "checkout": "mcg-cart",
    "storeId": 4,
-   "checkedAt": "2026-12-06T08:32:40.598Z",
-   "items": 10651
+   "checkedAt": "2026-12-07T21:03:11.571Z",
+   "items": 10707
   },
   "seasonskosher.com/toms-river": {
    "origin": "https://seasonskosher.com",
    "checkout": "mcg-cart",
    "storeId": 9,
-   "checkedAt": "2026-12-06T08:38:28.241Z",
-   "items": 8322
+   "checkedAt": "2026-12-07T21:09:33.995Z",
+   "items": 8389
   },
   "superstopnj.com/lakewood": {
    "origin": "https://superstopnj.com",
    "checkout": "mcg-cart",
    "storeId": 1,
-   "checkedAt": "2026-12-06T08:32:22.176Z",
-   "items": 6457
+   "checkedAt": "2026-12-07T21:02:37.959Z",
+   "items": 6471
   }
  }
 }
